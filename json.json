@@ -1,0 +1,16 @@
+{
+
+    "KOD":"1",
+    "AD":"Göktuğ",
+    "ADRES":"namık kemal mah",
+    "TEL1":"23423423",
+    "tel2":"13422342",
+    "fax":"1243252125",
+    "il":"istanbul",
+    "ilce":"wqeqweqwe",
+    "ssk":"sdadsadasd",
+    "aktif":"sadasdasdsa",
+    "firmakod":"teste",
+    "rolles": ["elma","armut"]
+
+}
